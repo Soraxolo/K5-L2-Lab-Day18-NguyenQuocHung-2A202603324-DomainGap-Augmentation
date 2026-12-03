@@ -1,0 +1,85 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giả thuyết: gói augmentation đơn giản (lật ngang, đổi độ sáng HSV, dịch và thu phóng) sẽ giúp model chịu được chênh lệch sáng tối và kích thước vật thể giữa hai miền ảnh.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.4,
+      "hsv_s": 0.5,
+      "translate": 0.1,
+      "scale": 0.4
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 22,
+  "labels": "e932d4f81fcb",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 10,
+        "fp": 6,
+        "ap50": 45.7,
+        "recall": 38.5,
+        "precision": 62.5
+      },
+      "car": {
+        "support": 108,
+        "tp": 65,
+        "fp": 13,
+        "ap50": 69.8,
+        "recall": 60.2,
+        "precision": 83.3
+      },
+      "all": {
+        "support": 134,
+        "tp": 75,
+        "fp": 19,
+        "ap50": 57.8,
+        "recall": 56.0,
+        "precision": 79.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

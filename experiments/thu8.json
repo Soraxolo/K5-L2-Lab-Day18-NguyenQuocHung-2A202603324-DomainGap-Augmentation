@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: lớp person kém hơn car khoảng 24 điểm AP50, nên dán thêm người cắt từ simulator vào ảnh train sẽ tăng số mẫu người và kéo AP50 person lên.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5, "hsv_v": 0.4, "hsv_s": 0.5, "translate": 0.1, "scale": 0.4},
+  "offline": {"copies": 1, "apply_to": "real", "paste_person": 3, "paste_car": 2},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

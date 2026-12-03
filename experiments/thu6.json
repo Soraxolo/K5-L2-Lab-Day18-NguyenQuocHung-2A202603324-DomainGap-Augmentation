@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: đổi phong cách màu ảnh mô phỏng theo histogram ảnh thật sẽ thu hẹp khác biệt màu sắc giữa hai miền, nên ảnh mô phỏng đóng góp nhiều hơn cho AP50 trên ảnh thật.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "hist"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

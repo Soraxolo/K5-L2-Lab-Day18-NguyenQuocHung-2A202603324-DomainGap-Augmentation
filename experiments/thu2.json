@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: 200 ảnh mô phỏng lấn át 30 ảnh thật, giảm còn 100 ảnh mô phỏng sẽ giữ được lợi ích mà bớt kéo model về miền synthetic.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

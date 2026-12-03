@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: gộp hai thay đổi đã có ích riêng lẻ, tức 200 ảnh mô phỏng của thu1 cộng gói augmentation đơn giản của thu4, sẽ cho AP50 cao hơn từng thứ một.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5, "hsv_v": 0.4, "hsv_s": 0.5, "translate": 0.1, "scale": 0.4},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

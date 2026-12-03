@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: mosaic và mixup ghép nhiều ảnh trong một khung nên tăng số vật thể nhỏ mỗi lượt học, giúp bắt được xe và người ở xa mà hai baseline hay bỏ sót.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "mosaic": 0.8, "mixup": 0.15},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

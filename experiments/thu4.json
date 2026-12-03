@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: gói augmentation đơn giản (lật ngang, đổi độ sáng HSV, dịch và thu phóng) sẽ giúp model chịu được chênh lệch sáng tối và kích thước vật thể giữa hai miền ảnh.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "hsv_v": 0.4, "hsv_s": 0.5, "translate": 0.1, "scale": 0.4},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

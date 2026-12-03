@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: thu8 dán vật thể rất tốt cho lớp person nhưng dùng 200 ảnh mô phỏng, trong khi 100 ảnh lại tốt hơn ở thu4, nên hạ xuống 100 ảnh mà vẫn dán vật thể sẽ cho kết quả cao nhất.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "hsv_v": 0.4, "hsv_s": 0.5, "translate": 0.1, "scale": 0.4},
+  "offline": {"copies": 1, "apply_to": "real", "paste_person": 3, "paste_car": 2},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

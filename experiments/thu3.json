@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: chỉ bật lật ngang trên cấu hình trộn tốt nhất sẽ tăng AP50 vì đường phố đối xứng trái phải, đo riêng tác động của một phép biến đổi.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

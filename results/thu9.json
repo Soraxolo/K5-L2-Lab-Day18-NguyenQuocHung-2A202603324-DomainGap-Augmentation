@@ -1,0 +1,90 @@
+{
+  "name": "thu9",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giả thuyết: thu8 dán vật thể rất tốt cho lớp person nhưng dùng 200 ảnh mô phỏng, trong khi 100 ảnh lại tốt hơn ở thu4, nên hạ xuống 100 ảnh mà vẫn dán vật thể sẽ cho kết quả cao nhất.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.4,
+      "hsv_s": 0.5,
+      "translate": 0.1,
+      "scale": 0.4
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 3,
+      "paste_car": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 20,
+  "labels": "e932d4f81fcb",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 16,
+        "fp": 12,
+        "ap50": 48.0,
+        "recall": 61.5,
+        "precision": 57.1
+      },
+      "car": {
+        "support": 108,
+        "tp": 64,
+        "fp": 20,
+        "ap50": 68.5,
+        "recall": 59.3,
+        "precision": 76.2
+      },
+      "all": {
+        "support": 134,
+        "tp": 80,
+        "fp": 32,
+        "ap50": 58.2,
+        "recall": 59.7,
+        "precision": 71.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

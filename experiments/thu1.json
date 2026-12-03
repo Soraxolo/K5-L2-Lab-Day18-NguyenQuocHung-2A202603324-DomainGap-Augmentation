@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: thêm 200 ảnh mô phỏng vào 30 ảnh thật sẽ bù số lượng mẫu còn thiếu và kéo AP50 trên ảnh thật lên so với real_only.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
